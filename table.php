@@ -1,5 +1,5 @@
 <?php
-//NATALI THAER ABU SHBAK 220230818 
+
 $students = [
     ['stdNo' => '20003', 'stdName' => 'Ahmed Ali', 'stdEmail' => 'ahmed@gmail.com', 'stdGAP' => 88.7],
     ['stdNo' => '30004', 'stdName' => 'Mona Khalid', 'stdEmail' => 'mona@gmail.com', 'stdGAP' => 78.5],
